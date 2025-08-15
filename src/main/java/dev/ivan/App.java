@@ -5,6 +5,7 @@ package dev.ivan;
  */
 public class App {
     public static void main(String[] args) {
-
+        Loops loops = new Loops();
+        loops.timesTable(2);
     }
 }
