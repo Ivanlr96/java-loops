@@ -1,11 +1,13 @@
 package dev.ivan;
 
-/**
- * Hello world!
- */
+import java.util.List;
 public class App {
     public static void main(String[] args) {
         Loops loops = new Loops();
-        loops.timesTable(2);
+        List<String> table = loops.generateTimesTable(5);
+        System.out.println(String.join("\n", table));
+        
+
+
     }
 }

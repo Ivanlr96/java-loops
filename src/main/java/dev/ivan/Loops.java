@@ -1,10 +1,15 @@
 package dev.ivan;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Loops {
-       public void  timesTable (int num) {
+      public List<String> generateTimesTable(int n) {
+        List<String> table = new ArrayList<>();
         for (int i = 1; i <= 10; i++) {
-            System.out.println(num + " x " + i + " = " + (num * i));
+            table.add(n + " x " + i + " = " + (n * i));
         }
+        return table;
     }
 
 }
